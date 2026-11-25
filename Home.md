@@ -2,7 +2,7 @@ Das ist mein Test-Wiki für den ZLI-Kurs.
 Hier zeige ich Beispielcode und ein Bild aus meinem Gist.
 
 
-<!DOCTYPE html>
+```<!DOCTYPE html>
 <head>
   <meta charset="UTF-8">
   <title>Hello World</title>
@@ -13,4 +13,4 @@ Hier zeige ich Beispielcode und ein Bild aus meinem Gist.
   <img width="150" height="150" alt="gehirn" src="https://github.com/user-attachments/assets/503bd5cb-9423-4ed6-b783-729fa5f33566" />
   <script src="https://gist.github.com/CyrilWrann/fc15ff6e22a92cd5653ca56a28da70de.js"></script>
 </body>
-</html>
+</html>```
